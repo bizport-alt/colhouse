@@ -601,9 +601,9 @@
 
     <script>
     function openBlogModal(id){var m=document.getElementById(id);if(m){m.classList.add('active');document.body.style.overflow='hidden';}}
-    function closeBlogModal(){document.querySelectorAll('#blog-01,#blog-02,#blog-03').forEach(function(m){m.classList.remove('active');});document.body.style.overflow='';}
+    function closeBlogModal(){document.querySelectorAll('#blog-01,#blog-02,#blog-03,#blog-04').forEach(function(m){m.classList.remove('active');});document.body.style.overflow='';}
     function closeAndScroll(){document.querySelectorAll('.modal-overlay').forEach(function(m){m.classList.remove('active');});document.body.style.overflow='';setTimeout(function(){document.getElementById('contact').scrollIntoView({behavior:'smooth'});},100);}
-    document.addEventListener('DOMContentLoaded',function(){['blog-01','blog-02','blog-03'].forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('click',function(e){if(e.target===el)closeBlogModal();});}});document.querySelectorAll('#blog-01 .modal-close,#blog-02 .modal-close,#blog-03 .modal-close').forEach(function(btn){btn.addEventListener('click',closeBlogModal);});});
+    document.addEventListener('DOMContentLoaded',function(){['blog-01','blog-02','blog-03','blog-04'].forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('click',function(e){if(e.target===el)closeBlogModal();});}});document.querySelectorAll('#blog-01 .modal-close,#blog-02 .modal-close,#blog-03 .modal-close,#blog-04 .modal-close').forEach(function(btn){btn.addEventListener('click',closeBlogModal);});});
     </script>
     <section class="blog" id="blog">
         <div class="section-header">
@@ -637,6 +637,15 @@
                     <h3>Renovate, Let, Sell: How to Maximise Your Cape Town Property Investment</h3>
                     <p>A strategic renovation followed by the right sales or lettings approach can transform your return. Here's how a turnkey process makes the difference.</p>
                     <span class="blog-card-link" onclick="openBlogModal('blog-03')">Read More &rarr;</span>
+                </div>
+            </div>
+            <div class="blog-card" onclick="openBlogModal('blog-04')">
+                <img loading="lazy" src="Interiors.jpg" alt="How to Choose Curtain Fabrics That Last in Cape Town's Climate" class="blog-card-img">
+                <div class="blog-card-body">
+                    <p class="blog-card-tag">Interiors</p>
+                    <h3>How to Choose Curtain Fabrics That Last in Cape Town's Climate</h3>
+                    <p>Salt air, sun and shifting humidity are hard on the wrong fabric. Here's how to choose curtains that hold their colour, shape and comfort for years.</p>
+                    <span class="blog-card-link" onclick="openBlogModal('blog-04')">Read More &rarr;</span>
                 </div>
             </div>
         </div>
@@ -727,6 +736,43 @@
 
                 <h4>The Turnkey Advantage</h4>
                 <p>When one team manages the renovation, the interiors, the client liaison and the sales or lettings process, everything moves faster and nothing falls through the cracks. You get a single point of contact, consistent quality, and a property that reaches market in the best possible condition at the earliest possible moment. That's what turnkey means in practice, and it's where the real returns are made.</p>
+            </div>
+            <a href="#contact" class="modal-cta" onclick="closeAndScroll();return false;">Get in Touch</a>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="blog-04">
+        <div class="modal-panel">
+            <button class="modal-close" onclick="closeAllModals()">&times;</button>
+            <h3>How to Choose Curtain Fabrics That Last in Cape Town's Climate</h3>
+            <div class="blog-modal-body">
+                <p>Cape Town is beautiful on a curtain fabric's worst day. Strong UV, salty coastal air, shifting humidity between seasons and, depending on your suburb, plenty of wind through open windows — it's a lot for a piece of fabric to stand up to. Choose well and your curtains will still look sharp in ten years. Choose on looks alone and you may be replacing them in two. Here's what we tell clients before they commit to a fabric.</p>
+
+                <h4>Sun Is the Biggest Threat</h4>
+                <p>UV exposure is the main reason curtains fade, weaken and eventually tear along the fold lines. South-facing and sea-facing rooms take the worst of it.</p>
+                <ul>
+                    <li>Solution-dyed acrylics and performance polyesters resist fading far better than natural fibres</li>
+                    <li>Tightly woven fabrics block more UV than loose, open weaves</li>
+                    <li>Lined curtains add a protective layer that extends the life of the outer fabric significantly</li>
+                    <li>Darker, saturated colours generally show fading faster than mid-tones — worth factoring into your choice for sun-facing rooms</li>
+                </ul>
+
+                <h4>Humidity and Salt Air Change the Equation</h4>
+                <p>Coastal and harbourside properties deal with a different challenge — moisture in the air that natural fibres absorb and release as they swell and contract. Over time this can warp drapery, encourage mildew, and dull colour.</p>
+                <ul>
+                    <li>Polyester and polyester-blends handle humidity far better than pure cotton or linen</li>
+                    <li>Performance and outdoor-rated fabrics are worth considering for covered patios, sunrooms or homes right on the water</li>
+                    <li>Good ventilation and occasional airing out matter as much as fabric choice — even the best fabric benefits from a room that breathes</li>
+                </ul>
+
+                <h4>Weight and Weave Affect More Than Looks</h4>
+                <p>A heavier weave holds its shape better over time and drapes more predictably, which matters in homes with sea breezes moving through open windows. Lightweight sheers are lovely for softness and light diffusion, but they're better paired with a heavier curtain or blind for rooms that need real light control or privacy.</p>
+
+                <h4>Matching Fabric to Room</h4>
+                <p>Not every room needs the same fabric. Bedrooms benefit from blockout linings and heavier, UV-stable fabrics for both comfort and durability. Living areas facing the coast do well with performance fabrics that handle sun and salt without sacrificing style. Bathrooms and kitchens, where humidity spikes are common, are usually better suited to blinds or shutters than fabric at all — something we can advise on as part of a full interiors brief.</p>
+
+                <h4>Getting It Right the First Time</h4>
+                <p>The fabrics that look best in a showroom aren't always the ones that perform best in a Cape Town home. We consult on fabric selection as part of our interiors service, taking into account your room's orientation, proximity to the coast, and how the space is used day to day — so you get curtains that still look considered years from now, not just on installation day.</p>
             </div>
             <a href="#contact" class="modal-cta" onclick="closeAndScroll();return false;">Get in Touch</a>
         </div>
